@@ -14,19 +14,19 @@ Trying to remember the diffs!
 ```git commit -m "This is a message"```
 
 
-# create a new branch within your local repository
+##create a new branch within your local repository##
 
 ```git branch -b newBranchName
 
-# delete a branch
+## delete a branch ##
 
 ```git branch -D branchName``` 
 
-# pull new commits from master into current local branch
+## pull new commits from master into current local branch ##
 
 ```git pull origin master```
 
-# push branch to origin repo
+## push branch to origin repo ##
 
 ```git push origin master```
 
