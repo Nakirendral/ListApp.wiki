@@ -13,6 +13,8 @@ Trying to remember the diffs!
 
 ```git commit -m "This is a message"```
 
+```git checkout branchName```
+
 # create a new branch within your local repository #
 
 ```git branch -b newBranchName
