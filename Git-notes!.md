@@ -5,6 +5,15 @@ Trying to remember the diffs!
 <local_branch>
 <remote_branch>
 
+```git status```
+
+```git branch```
+
+```git add .```
+
+```git commit -m "This is a message"```
+
+
 # create a new branch within your local repository
 
 ```git branch -b newBranchName
